@@ -1,6 +1,6 @@
 # Creating Your First Issue Branch
 
-**Once you've been assigned an issue, you'll need to create a branch to address it in your local IDE. Issue branches give you the ability to create new code features and make changes to add to our development environment.**
+**Once you've been assigned an issue, you'll need to create a branch to work on it in your local IDE. Issue branches give you the ability to create new code features and make changes to add to our development environment.**
 
 > First, click the branch dropdown button from the repository home screen:
 ![image](https://user-images.githubusercontent.com/80142097/193421467-040a7c0c-1dc2-4092-b16c-85cceaeafaf6.png)
@@ -42,10 +42,10 @@ Node.js is a runtime environment we are using to execute our JavaScript code. Th
 
 <img width="478" alt="image" src="https://user-images.githubusercontent.com/80142097/193423230-a298f181-eabf-4d0b-8c17-4283c25d7452.png">
 
-Great! Now that you've downloaded Node.js LTS and run the installer, you can restart your IDE for the changes to take effect. Now, either from your IDE's integrated terminal or your command line interface, 
+Great! Now that you've downloaded Node.js LTS and run the installer, you can restart your IDE for the changes to take effect. Now, either from your IDE's integrated terminal or your Command Line Interface (CLI), 
 * Navigate to the "frontend" directory path. 
 * Once you are in the frontend directory (e.g., "C:\Users\Luke\Projects\Music-Insights\frontend"), run "node --version" to verify it has been installed correctly. 
-* Run " npm install " 
+* If it is, Run " npm install " 
 * Navigate to the backend directory and run " npm install " as well
 
 Congratulations, you are able to run the code now. All you have to do is setup a one time configuration.
