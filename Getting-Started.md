@@ -18,7 +18,7 @@ Paste the link in the URL box and click clone\
 ![image](https://user-images.githubusercontent.com/80142097/193422396-2edbe6bf-9654-4baf-8fb5-d20a4f993024.png)
 
 # Pushing to the Right Branch
-After you've made some changes, you will need to confirm that you are pushing them to the correct branch. **_We never will push to develop or production_**, those are updated through merging your issue branch with develop after a pull request is approved. 
+After you've made code changes, you need to confirm that you are pushing them to the correct branch. **_We never will push to develop or production_**, those are updated through merging your issue branch with develop after a pull request is approved. 
 
 Every IDE has a different implementation of its GIT plugin, but in WebStorm, the "working" branch is displayed in the bottom right. You can switch between branches using the button there, as well as create new ones for convenience. Below is a snippet of my WebStorm footer where I can see I am currently working in the develop branch. Since I was issued a task to create that home page button and I created a new issue branch to handle that I'll need to switch over to work in the _HomePageButton_ branch. Click the red circled area in the footer below to view the branch menu.
 ![image](https://user-images.githubusercontent.com/80142097/193422660-23956161-0ec8-47af-a232-777f58464b7d.png)
