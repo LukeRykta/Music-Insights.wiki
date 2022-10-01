@@ -26,11 +26,11 @@ After you've made code changes, you need to confirm that you are pushing them to
 ![image](https://user-images.githubusercontent.com/80142097/193422660-23956161-0ec8-47af-a232-777f58464b7d.png)
 Now, click the branch you want to "checkout." (NOTE: in my case, I already have a local copy of HomePageButton, so you'll probably need to choose the Remote Branch origin/HomePageButton to get it from Github for the first time)
 
-![image](https://user-images.githubusercontent.com/80142097/193422825-4b824ea4-5add-403c-a419-a9426892d1cc.png)
+> ![image](https://user-images.githubusercontent.com/80142097/193422825-4b824ea4-5add-403c-a419-a9426892d1cc.png)
 
 > Select Checkout highlighted in blue:
 
-![image](https://user-images.githubusercontent.com/80142097/193422865-c762bdf3-0ac8-4465-b6d1-b03326669663.png)
+> ![image](https://user-images.githubusercontent.com/80142097/193422865-c762bdf3-0ac8-4465-b6d1-b03326669663.png)
 
 > You have successfully switched working branches! Now you are safe to commit and push changes to the issue branch and make a pull request.
 
@@ -70,6 +70,6 @@ Now that we have Node installed and our branch cloned locally, it's time to run 
 3. Hit apply at the bottom right of the configuration window
 4. Hit OK
 
-![image](https://user-images.githubusercontent.com/80142097/193424210-84a123e7-bb54-4898-b496-1864175a3b19.png)
+> ![image](https://user-images.githubusercontent.com/80142097/193424210-84a123e7-bb54-4898-b496-1864175a3b19.png)
 
 Well done. You're ready to hit that big play button and see the code load in browser. 
