@@ -1,6 +1,6 @@
 # Creating Your First Issue Branch
 
-**Once you've been assigned an issue, you'll need to create a branch to work on it in your local IDE. Issue branches give you the ability to create new code features and make changes to add to our development environment.**
+**Once you've been assigned an issue, you'll need to create a branch to work on it in your local IDE. Issue branches give you the ability to work on the same codebase as your team without creating merge conflicts.**
 
 > First, click the branch dropdown button from the repository home screen:
 ![image](https://user-images.githubusercontent.com/80142097/193421467-040a7c0c-1dc2-4092-b16c-85cceaeafaf6.png)
