@@ -74,9 +74,9 @@ Now that we have Node installed and our branch cloned locally, it's time to run 
 
 Well done. You're ready to hit that big play button and see the code load in browser. 
 
-`app.use((req, res, next) => {`
-    `res.header('Access-Control-Allow-Origin', '*');`
-    `res.header('Access-Control-Allow-Headers', 'Origin, X-Requested-With, Content-Type, Accept, x-client-key, x-client-token, x-client-secret, Authorization');`
-    `res.header("Access-Control-Allow-Methods", "GET,PUT,POST,DELETE,PATCH,OPTIONS");`
-    `next();`
-`});`
+`app.use((req, res, next) => {
+    res.header('Access-Control-Allow-Origin', '*');
+    res.header('Access-Control-Allow-Headers', 'Origin, X-Requested-With, Content-Type, Accept, x-client-key, x-client-token, x-client-secret, Authorization');
+    res.header("Access-Control-Allow-Methods", "GET,PUT,POST,DELETE,PATCH,OPTIONS");
+    next();
+});`
